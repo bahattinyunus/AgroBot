@@ -39,3 +39,7 @@ move_base.launch respectively.
 
 Future Work:                                                                                                    
   Navigate to Multiway_points.
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
