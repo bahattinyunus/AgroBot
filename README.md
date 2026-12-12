@@ -40,10 +40,12 @@ move_base.launch respectively.
 Future Work:                                                                                                    
   Navigate to Multiway_points.
 
+---
+
 <!-- ARAT-DYNAMICS-BRAND -->
 <p align="center">
   <a href="https://github.com/ARAT-DYNAMICS">
-    <img src="https://img.shields.io/badge/ARAT_DYNAMICS-ROBOTICS%20%26%20AUTONOMOUS-0891B2?style=for-the-badge" alt="Robotics & Autonomous Systems" />
+    <img src="https://img.shields.io/badge/ARAT_DYNAMICS-SOFTWARE%20%26%20OPEN%20SOURCE-111827?style=for-the-badge" alt="Arat Dynamics" />
   </a>
 </p>
 
